@@ -1,2 +1,1 @@
-meow
-test2
+Do you need help? [Open an Issue!](https://github.com/khcrysalis/Feather/issues) | Made with 💖 by Samara M & Contributors
