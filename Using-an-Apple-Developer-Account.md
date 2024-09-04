@@ -17,6 +17,7 @@ This page will guide you to getting the proper files from your account associate
 
 4. You will now be able to select the certificate and export as a `.p12` file. (This step will have you make a password, remember this for the end)
 
+#
 ### Obtaining the `.mobileprovision`
 
 1. Go back to the apple developer profile and under identifiers, create a new app id. Make this app id explicit rather than wildcard, land enter your preferred reverse-domain name string (com.blank.yourshere as an example), enable the push notification capability, and now you've got your app id.
@@ -26,6 +27,7 @@ This page will guide you to getting the proper files from your account associate
 3. Under profiles, register one under adhoc distribution, select your app id that you have created previously, and select your iOS device of which you have added under the devices tab
     * Click continue and you will obtain your `.mobileprovision`
 
+#
 ### Obtaining the Feather `.ipa`
 
 1. Download the latest Feather ipa from <https://github.com/khcrysalis/Feather/releases>
