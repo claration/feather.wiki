@@ -11,6 +11,8 @@ This page is about how to import Signulous/UDID registrations certificates
     * Press `open in iTunes` on the pop up
     * Lastly, press `install`
 
+Congratulations! You've installed Feather on your device, now, you will need to import your certificates to be able to use Feather. The guide below will help you achieve that.
+
 ## Usage 
 
 This will guide you on how you will import your certificates to Feather
