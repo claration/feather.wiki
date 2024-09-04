@@ -3,6 +3,7 @@ This page is about how to import KravaSign certificates
 ## Gathering Files
 
 ### Obtaining the `.p12` & `.mobileprovision`
+
 1. Purchase KravaSign at [kravasign.com](https://kravasign.com),
     * Wait the time (usually 72 hours)
     * Join the discord and make a ticket with your receipt/order number
@@ -11,7 +12,9 @@ This page is about how to import KravaSign certificates
     * `.mobileprovision` (provisioning profile)
     * Folder titled with the certificate password
 
+#
 ### Obtaining the Feather `.ipa`
+
 1. Download the latest Feather ipa from <https://github.com/khcrysalis/Feather/releases>
 
 ## Installation Guide
