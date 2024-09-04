@@ -7,4 +7,23 @@ Feather is an on-device signing tool designed to be able to install apps on your
 
 ## Table of Contents
 
-* [**Usage**](https://github.com/khcrysalis/Feather/wiki/usage)
+* [**Home**](https://github.com/khcrysalis/Feather/wikie)
+    * [**About**](https://github.com/khcrysalis/Feather/wiki#about)
+    * [**Table of Contents**](https://github.com/khcrysalis/Feather/wiki#table-of-contents)
+* [**Using an Apple Developer Account**](https://github.com/khcrysalis/Feather/wiki/Using-an-Apple-Developer-Account)
+    * [**Gathering Files**](https://github.com/khcrysalis/Feather/wiki/Using-an-Apple-Developer-Account#gathering-files)
+    * [**Installation**](https://github.com/khcrysalis/Feather/wiki/Using-an-Apple-Developer-Account#installation)
+    * [**Usage**](https://github.com/khcrysalis/Feather/wiki/Using-an-Apple-Developer-Account#usage)
+* [**Using KravaSign Certs**](https://github.com/khcrysalis/Feather/wiki/Using-KravaSign-Certs)
+    * [**Gathering Files**](https://github.com/khcrysalis/Feather/wiki/Using-KravaSign-Certs#gathering-files)
+    * [**Installation**](https://github.com/khcrysalis/Feather/wiki/Using-KravaSign-Certs#installation)
+    * [**Usage**](https://github.com/khcrysalis/Feather/wiki/Using-KravaSign-Certs#usage)
+* [**Using Signulous Certs**](https://github.com/khcrysalis/Feather/wiki/Using-Signulous-Certs)
+    * [**Gathering Files**](https://github.com/khcrysalis/Feather/wiki/Using-Signulous-Certs#gathering-files)
+    * [**Installation**](https://github.com/khcrysalis/Feather/wiki/Using-Signulous-Certs#installation)
+    * [**Usage**](https://github.com/khcrysalis/Feather/wiki/Using-Signulous-Certs#usage)
+
+
+
+
+
