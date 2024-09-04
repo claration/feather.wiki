@@ -1,4 +1,4 @@
-This page is about how to import Signulous/UDID registrations certificates
+    This page is about how to import Signulous/UDID registrations certificates
 
 ## Installation Guide
 
@@ -16,7 +16,7 @@ This page is about how to import Signulous/UDID registrations certificates
 
 ## Usage 
 
-This will guide you on how you will import your certificates to Feather
+    This will guide you on how you will import your certificates to Feather
 
 1. Make sure Feather is installed and on your homescreen
 2. Go to [udidregistrations.com](https://udidregistrations.com), go to check order, put in your udid)
