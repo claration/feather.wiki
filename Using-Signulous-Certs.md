@@ -12,6 +12,7 @@ This page is about how to import Signulous/UDID registrations certificates
     * `.p12` (certificate)
     * `.mobileprovision` (provisioning profile)
 
+#
 ### Obtaining the Feather `.ipa`
 
 1. Download the latest Feather ipa from <https://github.com/khcrysalis/Feather/releases>
