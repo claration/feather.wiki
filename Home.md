@@ -1,5 +1,4 @@
-Welcome to the Feather wiki!
-
+Welcome to the Feather wiki!\
 This wiki is a work in progress, contributors feel free to edit and modify the wiki to add/update information.
 
 ## About
