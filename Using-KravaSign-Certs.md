@@ -21,6 +21,6 @@ This will guide you on how you will import your certificates to Feather
 
 1. Make sure Feather is installed and on your homescreen
 2. Open Feather and go to the settings tab in the bottom left corner, scroll down to signing and add your files
-* Password for KravaSign certificate is the same one you used to sign Feather initially
+    * Password for KravaSign certificate is the same one you used to sign Feather initially
 
 Congratulations, you can now sign and install any ipa with Feather
