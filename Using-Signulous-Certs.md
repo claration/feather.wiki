@@ -5,11 +5,12 @@ This page is about how to import Signulous/UDID registrations certificates
 1. Purchase signulous at [signulous.com](https://signulous.com)
     * Wait the time period (usually 72 hrs)
 2. Download the latest Feather ipa from <https://github.com/khcrysalis/Feather/releases>
+3. Go to signulous and..
     * Go to `upload app`
     * Select the ipa you just downloaded
     * Press `upload`, and after its finished, download the IPA
     * Press `open in iTunes` on the pop up
-    * Lastly, press `install`
+    * Lastly, press `install`, and it will proceed to install
 
 Congratulations! You've installed Feather on your device, now, you will need to import your certificates to be able to use Feather. The guide below will help you achieve that.
 
