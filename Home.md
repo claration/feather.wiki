@@ -5,6 +5,12 @@ This wiki is a work in progress, contributors feel free to edit and modify the w
 
 Feather is an on-device signing tool designed to be able to install apps on your device with ease, provided you have valid certificates to be able to sideload to your device (i.e. from the Apple Developer Program).
 
+> [!WARNING]
+> iOS 18 may have issues with installation, if so its advised you stay off beta software when using this tool.
+
+> [!TIP]
+> If you're using a DNS method to sign, please do not blacklist `app.localhost.direct`, as it would interfere with installation
+
 ## Table of Contents
 
 * [**Home**](https://github.com/khcrysalis/Feather/wikie)
