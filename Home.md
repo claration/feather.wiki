@@ -23,7 +23,21 @@ Feather is an on-device signing tool designed to be able to install apps on your
     * [**Installation**](https://github.com/khcrysalis/Feather/wiki/Using-Signulous-Certs#installation)
     * [**Usage**](https://github.com/khcrysalis/Feather/wiki/Using-Signulous-Certs#usage)
 
+## Contributing
 
+1. Clone the repository to your machine
 
+```sh
+git clone https://github.com/khcrysalis/feather
+cd feather
+```
 
+2. Build to your device
+    * `make package SCHEME="'feather (Debug)'"`
+    * OR use Xcode to deploy Feather to your device
 
+3. Edit the code; and after testing and found your changes are good and ready, you may move on to the next step
+
+4. [Create a pull request](https://github.com/khcrysalis/Feather/pulls) so your changes can be integrated info Feather
+     * Make sure you read the [Code of Conduct](https://github.com/khcrysalis/Feather?tab=coc-ov-file) before contributing
+     * Any large requests please create an issue first before doing so
