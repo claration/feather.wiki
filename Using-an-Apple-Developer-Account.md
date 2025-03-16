@@ -34,7 +34,7 @@ This page will guide you to getting the proper files from your account associate
 
 ## Installation
 
-1. Go to [sign.kravasign.com](https://sign.kravasign.com)
+1. Go to [sign.kravasign.com](https://sign.kravasign.com) (this must be done on your mobile device)
     * Upload all the neccessary files
         * `.p12`, `.mobileprovision`, `.ipa`, and type in the certificate password
     * Press `sign`, and it will proceed to install.
