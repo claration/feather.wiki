@@ -2,7 +2,7 @@
 
 ### Obtaining the `.p12`
 
-1. Make sure the openssl is set up on your computer
+1. Make sure that openssl is set up on your computer
 
 2. Run these two commands to generate a .csr and .key file (fill out a password for the .key file), you will be prompted to put in some information after running
   - `openssl genrsa -out csr.key 2048`
