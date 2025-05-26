@@ -24,7 +24,7 @@ Now that you have your .p12, everything else can be done through the apple devel
 #
 ### Obtaining the `.mobileprovision`
 
-1. Go back to the apple developer profile and under identifiers, create a new app id. Make this app id explicit rather than wildcard, land enter your preferred reverse-domain name string (com.blank.yourshere as an example), enable the push notification capability, and now you've got your app id.
+1. Go back to the apple developer profile and under identifiers, create a new app id. Make this app id explicit rather than wildcard, and enter your preferred reverse-domain name string (com.blank.yourshere as an example), enable the push notification capability, and now you've got your app id.
 2. If you haven't already, add your iOS device under the devices section with your UDID.
     * Use iTunes to find your UDID
     * Or use [udid.tech](https://udid.tech) to see what your UDID is, has to be downloaded on device
