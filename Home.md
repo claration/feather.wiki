@@ -43,7 +43,7 @@ cd feather
 ```
 
 2. Build to your device
-    * `make package SCHEME="'feather (Debug)'"`
+    * `make`
     * OR use Xcode to deploy Feather to your device
 
 3. Edit the code; and after testing and found your changes are good and ready, you may move on to the next step
