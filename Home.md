@@ -30,7 +30,7 @@ Feather is an on-device signing tool designed to be able to install apps on your
     * [**Gathering Files**](https://github.com/khcrysalis/Feather/wiki/Using-Signulous-Certs#gathering-files)
     * [**Installation**](https://github.com/khcrysalis/Feather/wiki/Using-Signulous-Certs#installation)
     * [**Usage**](https://github.com/khcrysalis/Feather/wiki/Using-Signulous-Certs#usage)
-* [Apple Developer Account + Local + Open Source](https://github.com/khcrysalis/Feather/wiki/Apple-Developer-Account---Local---Open-Source)
+* [**Apple Developer Account + Local + Open Source**](https://github.com/khcrysalis/Feather/wiki/Apple-Developer-Account---Local---Open-Source)
 
 ## Contributing
 
