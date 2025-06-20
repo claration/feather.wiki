@@ -48,5 +48,4 @@ cd feather
 3. Edit the code; and after testing and found your changes are good and ready, you may move on to the next step
 
 4. [Create a pull request](https://github.com/khcrysalis/Feather/pulls) so your changes can be integrated info Feather
-     * Make sure you read the [Code of Conduct](https://github.com/khcrysalis/Feather?tab=coc-ov-file) before contributing
-     * Any large requests please create an issue first before doing so
+     * Make sure you read the [Code of Conduct](https://github.com/khcrysalis/Feather?tab=coc-ov-file) and [Contribution Rules](https://github.com/khcrysalis/Feather/blob/main/CONTRIBUTING.md) before contributing
