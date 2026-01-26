@@ -38,7 +38,7 @@ Now that you have your .p12, everything else can be done through the apple devel
 
 ## Installation
 
-1. Go to [sign.kravasign.com](https://sign.kravasign.com)
+1. Go to https://daisign.lol/
     * Upload all the neccessary files
         * `.p12`, `.mobileprovision`, `.ipa`, and type in the certificate password
     * Press `sign`, and it will proceed to install.
